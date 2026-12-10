@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- borda preta -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/pokedex_border" />
+        </shape>
+    </item>
+    <!-- anel branco -->
+    <item
+        android:bottom="4dp"
+        android:left="4dp"
+        android:right="4dp"
+        android:top="4dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/white" />
+        </shape>
+    </item>
+    <!-- azul -->
+    <item
+        android:bottom="10dp"
+        android:left="10dp"
+        android:right="10dp"
+        android:top="10dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/pokedex_led_blue" />
+        </shape>
+    </item>
+    <!-- brilho -->
+    <item
+        android:bottom="36dp"
+        android:left="16dp"
+        android:right="36dp"
+        android:top="14dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/pokedex_led_blue_light" />
+        </shape>
+    </item>
+</layer-list>

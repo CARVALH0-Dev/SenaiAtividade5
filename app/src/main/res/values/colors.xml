@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Pokédex Gen I (referência) -->
+    <color name="pokedex_desk">#FFF3E4DE</color>
+    <color name="pokedex_body">#FFE53935</color>
+    <color name="pokedex_body_dark">#FFC62828</color>
+    <color name="pokedex_hinge">#FF212121</color>
+    <color name="pokedex_border">#FF1A1A1A</color>
+    <color name="pokedex_bezel">#FFF2F2F2</color>
+    <color name="pokedex_screen">#FF2B2B2B</color>
+    <color name="pokedex_screen_dark">#FF1E1E1E</color>
+    <color name="pokedex_text">#FFF5F5F5</color>
+    <color name="pokedex_hint">#FF9E9E9E</color>
+    <color name="pokedex_led_blue">#FF4FC3F7</color>
+    <color name="pokedex_led_blue_light">#FFB3E5FC</color>
+    <color name="pokedex_led_red">#FFE53935</color>
+    <color name="pokedex_led_yellow">#FFFFEB3B</color>
+    <color name="pokedex_led_green">#FF66BB6A</color>
+    <color name="pokedex_button">#FF43A047</color>
+    <color name="pokedex_button_pressed">#FF2E7D32</color>
+    <color name="pokedex_button_text">#FFFFFFFF</color>
+    <color name="pokedex_speaker">#FF212121</color>
+    <color name="pokedex_pill_teal">#FF26A69A</color>
+    <color name="pokedex_control">#FF424242</color>
+
+    <!-- aliases usados pelos styles -->
+    <color name="pixel_bg">@color/pokedex_desk</color>
+    <color name="pixel_bg_dark">@color/pokedex_border</color>
+    <color name="pixel_panel">@color/pokedex_body</color>
+    <color name="pixel_panel_inner">@color/pokedex_screen</color>
+    <color name="pixel_border">@color/pokedex_border</color>
+    <color name="pixel_border_light">@color/pokedex_bezel</color>
+    <color name="pixel_text">@color/pokedex_text</color>
+    <color name="pixel_hint">@color/pokedex_hint</color>
+    <color name="pixel_button">@color/pokedex_button</color>
+    <color name="pixel_button_pressed">@color/pokedex_button_pressed</color>
+    <color name="pixel_button_text">@color/pokedex_button_text</color>
+</resources>

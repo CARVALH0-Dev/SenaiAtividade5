@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Pratica</string>
+    <string name="form_title">POKEDEX</string>
+    <string name="form_subtitle">REGISTRAR TREINADOR</string>
+    <string name="hint_nome">Nome</string>
+    <string name="hint_telefone">Telefone</string>
+    <string name="action_salvar">Salvar</string>
+</resources>

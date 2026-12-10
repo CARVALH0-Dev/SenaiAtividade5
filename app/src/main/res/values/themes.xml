@@ -1,0 +1,43 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Pratica" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pokedex_body</item>
+        <item name="colorOnPrimary">@color/pokedex_button_text</item>
+        <item name="android:statusBarColor">@color/pokedex_body_dark</item>
+        <item name="android:navigationBarColor">@color/pokedex_desk</item>
+        <item name="android:windowBackground">@color/pokedex_desk</item>
+        <item name="android:fontFamily">@font/press_start_2p</item>
+    </style>
+
+    <style name="Theme.Pratica" parent="Base.Theme.Pratica" />
+
+    <style name="TextAppearance.Pixel.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/press_start_2p</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/pokedex_text</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.Pixel.Subtitle" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/press_start_2p</item>
+        <item name="android:textSize">7sp</item>
+        <item name="android:textColor">@color/pokedex_hint</item>
+    </style>
+
+    <style name="TextAppearance.Pixel.Label" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/press_start_2p</item>
+        <item name="android:textSize">8sp</item>
+        <item name="android:textColor">@color/pokedex_text</item>
+    </style>
+
+    <style name="TextAppearance.Pixel.Input" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/press_start_2p</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@color/pokedex_text</item>
+    </style>
+
+    <style name="TextAppearance.Pixel.Button" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/press_start_2p</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@color/pokedex_button_text</item>
+    </style>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Borda externa preta -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/pixel_border" />
+        </shape>
+    </item>
+    <!-- Borda azul -->
+    <item
+        android:bottom="3dp"
+        android:left="3dp"
+        android:right="3dp"
+        android:top="3dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/pixel_border_light" />
+        </shape>
+    </item>
+    <!-- Fundo creme -->
+    <item
+        android:bottom="6dp"
+        android:left="6dp"
+        android:right="6dp"
+        android:top="6dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/pixel_panel" />
+        </shape>
+    </item>
+</layer-list>
